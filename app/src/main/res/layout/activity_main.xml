@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="50dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/txtCT"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Calcul Total TTC"
+        android:textSize="38sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/edtHT"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Saisir Montant HT" />
+
+    <EditText
+        android:id="@+id/edtTVA"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Saisir taux TVA" />
+
+    <EditText
+        android:id="@+id/edtQte"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Saisir Quantité" />
+
+    <Button
+        android:id="@+id/btnTTC"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Calculer Montant TTC" />
+
+    <Button
+        android:id="@+id/btnVid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Vider champs" />
+
+    <TextView
+        android:id="@+id/txtTVA"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txtTTC"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#F8F3F3"
+        android:textColor="#760D0D"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:visibility="visible" />
+
+
+</LinearLayout>

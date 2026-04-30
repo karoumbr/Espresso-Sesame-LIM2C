@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Espresso</string>
+    <string name="edtHT_Vide">Erreur: valeur vide montant HT</string>
+</resources>
